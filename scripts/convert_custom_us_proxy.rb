@@ -17,5 +17,5 @@ converted = rules.map.with_index(1) do |rule, index|
   "#{type},#{value}"
 end
 
-puts "# Generated from hengruili2000/Custom_OpenClash_Rules/rule/Custom_US_Proxy.yaml"
+puts "# Generated from delta-henry/Custom_OpenClash_Rules/rule/Custom_US_Proxy.yaml"
 puts converted

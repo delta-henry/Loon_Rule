@@ -1,27 +1,27 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Custom_US_Proxy.list",
+    "url": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Custom_US_Proxy.list",
     "role": "original",
-    "path": "sources/resources/9eba5dbdcb222761.txt",
+    "path": "sources/resources/b967024b0d5a6324.txt",
     "ok": true,
     "error": "",
-    "sha256": "a8fbe304b323e4829ef8cf2baf3daff33f68446e14c275fbe4d4858226694de6"
+    "sha256": "d75659a9baa31909aa38d442569f30f17d8ab4dada688dbf28827b9c8e29efad"
   },
   {
-    "url": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Anthropic.list",
+    "url": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Anthropic.list",
     "role": "original",
-    "path": "sources/resources/7379db10efbd06c3.txt",
+    "path": "sources/resources/f824dafd88f94159.txt",
     "ok": true,
     "error": "",
     "sha256": "3908ec440074d7a311633e92c130bc7e481697a3e80abe7ac205800cd98df653"
   },
   {
-    "url": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/category-ai-!cn.list",
+    "url": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/category-ai-!cn.list",
     "role": "original",
-    "path": "sources/resources/750881b4b98abc62.txt",
+    "path": "sources/resources/e06d54fdedc8adf6.txt",
     "ok": true,
     "error": "",
-    "sha256": "769b93196fa6c9295f891668f8cc63dfc22bb750d1c369fbbb64a1399d58322b"
+    "sha256": "09129f0f22750651cd8f1694f916e3c4f37da87226c578671c70651e7862d050"
   },
   {
     "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/AppleTV/AppleTV.list",
@@ -296,12 +296,12 @@
     "sha256": "063df1cd0590be44eb9656699966aa0b92c2deadfcf50288209e2870136ad291"
   },
   {
-    "url": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Category-Dev.list",
+    "url": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Category-Dev.list",
     "role": "original",
-    "path": "sources/resources/a1ae95234f6b7c8a.txt",
+    "path": "sources/resources/d4a78de02b7e1b25.txt",
     "ok": true,
     "error": "",
-    "sha256": "2a80308d2360e73d26c83c7027f4e0d478fefe725307448bf931cc5f02cd670a"
+    "sha256": "aae61bd729f35c20f89b56bd078244d19e93674dff493f4b483886b3d2934ecf"
   },
   {
     "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/Apple/Apple.list",
@@ -320,28 +320,28 @@
     "sha256": "b2686f63cab575aa3c408277efa15fe45c726a847f53cbcf7285f1d82bf8fc9c"
   },
   {
-    "url": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/category-cryptocurrency.list",
+    "url": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/category-cryptocurrency.list",
     "role": "original",
-    "path": "sources/resources/83eb34847d20189e.txt",
+    "path": "sources/resources/5059435dce1df02c.txt",
     "ok": true,
     "error": "",
-    "sha256": "20f8508812d98471cdeaa1547075046b841ea9acce167de6aa1e062a8caf1c5d"
+    "sha256": "7e8e6c4e46006fde018be5ea194873f807bd02c3ce10ed0f16e1404d1acee292"
   },
   {
-    "url": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/category-media.list",
+    "url": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/category-media.list",
     "role": "original",
-    "path": "sources/resources/88f443ca889db4b6.txt",
+    "path": "sources/resources/647106f1f2a83e77.txt",
     "ok": true,
     "error": "",
-    "sha256": "e7acec0fe63bf0d8bb17c574f49204f0cecc794c16eb48d49f28e085f6fafd55"
+    "sha256": "b44c2386d230a65943ce19d2be0c24819ed6b07b7da6bc7dec24bead9d16de83"
   },
   {
-    "url": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/category-entertainment.list",
+    "url": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/category-entertainment.list",
     "role": "original",
-    "path": "sources/resources/f3255facbdd060dc.txt",
+    "path": "sources/resources/fb3b4c30356503ee.txt",
     "ok": true,
     "error": "",
-    "sha256": "c27ebab7d33cbe6c997db8f73a90a4c5c49458a16f784660d69c8b194e760459"
+    "sha256": "e12b9bbd252543c3f6461ebd1b7e6690cd8279479973846b6fe26748e917a2f4"
   },
   {
     "url": "https://github.com/blackmatrix7/ios_rule_script/raw/refs/heads/master/rule/Loon/Proxy/Proxy.list",

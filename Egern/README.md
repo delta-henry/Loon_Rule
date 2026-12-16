@@ -7,7 +7,7 @@
 配置地址：
 
 ```text
-https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/Egern_custom.yaml
+https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/Egern_custom.yaml
 ```
 
 1. 在 Egern 中新建配置，通过上面的 URL 导入。
@@ -88,7 +88,7 @@ Speedtest Intl 在原有位置引用测速规则集，包括测速域名、关�
 
 - 工作流：[sync-egern-rules.yml](../.github/workflows/sync-egern-rules.yml)。每天台北时间 **04:23**（UTC 20:23）执行一次，同时支持手动运行及转换代码/源清单变更后的自动运行。
 - 上游和产物映射：`sources/remote-rules.json`。产物为 `rules/Anthropic.yaml`、`rules/Category-Dev.yaml`、`rules/TikTok.yaml`、`rules/Netflix.yaml`、`rules/Spotify.yaml`、`rules/LAN.yaml`、`rules/China.yaml`、`rules/Speedtest.yaml`。
-- 主配置使用 `https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/<名称>.yaml` 引用这些产物，客户端每 86400 秒拉取一次。流量规则和 DNS 分流引用相同的远程产物。
+- 主配置使用 `https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/<名称>.yaml` 引用这些产物，客户端每 86400 秒拉取一次。流量规则和 DNS 分流引用相同的远程产物。
 - 转换先下载并验证全部 8 个上游，再更新产物。遇到下载失败、未知语法、无法等价转换的逻辑或混合 no-resolve 语义时，工作流失败，不发布新产物，保留仓库中最后一次有效版本。上游没有变化时不创建无意义提交。
 - `rules/sync-report.json` 随每日工作流更新，记录每项上游 URL、内容哈希、转换条目数、排除项和逻辑转换信息。`conversion-report.json` 保存生成主配置时的记录。校验用同步报告核对当前产物的规则计数，允许上游排除项随同步变化。
 - 原上游的署名及许可注释保留在转换产物中。仍不支持的 PROCESS-NAME 条目明确记录在同步报告里，不伪造等价规则。
@@ -116,7 +116,7 @@ python3 Egern/scripts/test_remote_rules.py
 python3 Egern/scripts/validate.py
 ```
 
-`sources/Loon_custom.lcf` 是初始 Loon 输入，原 Git blob 为 `a1a224ed582cb5b94ece3a420440f6ef8f533d2f`。更新 Loon 输入时也需更新脚本中的来源版本及相应验证。后续通用设置和模块分别以 `sources/user-settings.yaml`、`sources/user-modules.yaml` 为准，重新生成时不会丢失。`sources/resources.json` 记录初始规则下载地址和 SHA-256，下载缓存 `sources/resources/` 不进入 Git。
+`sources/Loon_custom.lcf` 是初始 Loon 输入，当前 Git blob 为 `1c1588533e0c18937530e03e6a62a6d2e4d3aafb`（用户名替换前原 Git blob 为 `a1a224ed582cb5b94ece3a420440f6ef8f533d2f`）。更新 Loon 输入时也需更新脚本中的来源版本及相应验证。后续通用设置和模块分别以 `sources/user-settings.yaml`、`sources/user-modules.yaml` 为准，重新生成时不会丢失。`sources/resources.json` 记录初始规则下载地址和 SHA-256，下载缓存 `sources/resources/` 不进入 Git。
 
 日常同步不需要重新生成主配置：工作流只执行 `sync_remote_rules.py` 和 `test_remote_rules.py`，更新 `Egern/rules/`。只有策略/配置结构发生变化时才需要运行主配置生成器。
 
@@ -126,6 +126,6 @@ python3 Egern/scripts/validate.py
 
 ## 来源与署名
 
-- [原 Loon 配置](https://github.com/hengruili2000/Loon_Rule/blob/main/Loon_custom.lcf)，保留原文件中的 iKeLee 署名。
+- [原 Loon 配置](https://github.com/delta-henry/Loon_Rule/blob/main/Loon_custom.lcf)，保留原文件中的 iKeLee 署名。
 - [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)，替代规则来源；完整来源 URL 记录在报告和资源清单。
 - [Egern 配置示例](https://egernapp.com/docs/configuration/example/)、[策略组](https://egernapp.com/docs/configuration/policy_groups/)、[规则](https://egernapp.com/docs/configuration/rules/)、[DNS](https://egernapp.com/docs/configuration/dns/)、[模块兼容说明](https://egernapp.com/docs/faq/)、[官方格式转换器](https://gen.egernapp.com/)。

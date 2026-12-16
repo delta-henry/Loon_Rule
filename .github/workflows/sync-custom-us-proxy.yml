@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     env:
-      SOURCE_URL: https://raw.githubusercontent.com/hengruili2000/Custom_OpenClash_Rules/main/rule/Custom_US_Proxy.yaml
+      SOURCE_URL: https://raw.githubusercontent.com/delta-henry/Custom_OpenClash_Rules/main/rule/Custom_US_Proxy.yaml
       OUTPUT_FILE: rule/Custom_US_Proxy.list
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

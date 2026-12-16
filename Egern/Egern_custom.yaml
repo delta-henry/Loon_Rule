@@ -100,27 +100,27 @@ dns:
       match: "gamer.com.tw"
       value: "RemoteDNS"
   - proxy_rule_set:
-      match: "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Custom_US_Proxy.list"
+      match: "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Custom_US_Proxy.list"
       update_interval: 28800
       value: "RemoteDNS"
   - proxy_rule_set:
-      match: "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/TikTok.yaml"
+      match: "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/TikTok.yaml"
       update_interval: 86400
       value: "RemoteDNS"
   - proxy_rule_set:
-      match: "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/Anthropic.yaml"
+      match: "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/Anthropic.yaml"
       update_interval: 86400
       value: "RemoteDNS"
   - proxy_rule_set:
-      match: "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/category-ai-!cn.list"
+      match: "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/category-ai-!cn.list"
       update_interval: 28800
       value: "RemoteDNS"
   - proxy_rule_set:
-      match: "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/Speedtest.yaml"
+      match: "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/Speedtest.yaml"
       update_interval: 86400
       value: "RemoteDNS"
   - proxy_rule_set:
-      match: "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/Netflix.yaml"
+      match: "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/Netflix.yaml"
       update_interval: 86400
       value: "RemoteDNS"
   - proxy_rule_set:
@@ -128,7 +128,7 @@ dns:
       update_interval: 28800
       value: "RemoteDNS"
   - proxy_rule_set:
-      match: "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/Spotify.yaml"
+      match: "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/Spotify.yaml"
       update_interval: 86400
       value: "RemoteDNS"
   - proxy_rule_set:
@@ -264,7 +264,7 @@ dns:
       update_interval: 28800
       value: "RemoteDNS"
   - proxy_rule_set:
-      match: "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/Category-Dev.yaml"
+      match: "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/Category-Dev.yaml"
       update_interval: 86400
       value: "RemoteDNS"
   - proxy_rule_set:
@@ -276,23 +276,23 @@ dns:
       update_interval: 28800
       value: "DNSPod"
   - proxy_rule_set:
-      match: "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/LAN.yaml"
+      match: "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/LAN.yaml"
       update_interval: 86400
       value: "DNSPod"
   - proxy_rule_set:
-      match: "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/China.yaml"
+      match: "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/China.yaml"
       update_interval: 86400
       value: "DNSPod"
   - proxy_rule_set:
-      match: "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/category-cryptocurrency.list"
+      match: "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/category-cryptocurrency.list"
       update_interval: 28800
       value: "RemoteDNS"
   - proxy_rule_set:
-      match: "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/category-media.list"
+      match: "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/category-media.list"
       update_interval: 28800
       value: "RemoteDNS"
   - proxy_rule_set:
-      match: "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/category-entertainment.list"
+      match: "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/category-entertainment.list"
       update_interval: 28800
       value: "RemoteDNS"
   - proxy_rule_set:
@@ -477,7 +477,7 @@ policy_groups:
     - 新国手动场景
     - 美国手动场景
     - 全球手动场景
-    icon: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/icons/liquid-glass/proxy.png
+    icon: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/icons/liquid-glass/proxy.png
 - select:
     name: TikTok
     policies:
@@ -489,7 +489,7 @@ policy_groups:
     - 韩国手动场景
     - 美国手动场景
     - 全球手动场景
-    icon: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/icons/liquid-glass/tiktok.png
+    icon: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/icons/liquid-glass/tiktok.png
 - select:
     name: AI
     policies:
@@ -501,7 +501,7 @@ policy_groups:
     - 韩国手动场景
     - 新国手动场景
     - 全球手动场景
-    icon: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/icons/liquid-glass/ai.png
+    icon: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/icons/liquid-glass/ai.png
 - select:
     name: Speedtest Intl
     policies:
@@ -513,7 +513,7 @@ policy_groups:
     - 韩国手动场景
     - 新国手动场景
     - 美国手动场景
-    icon: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/icons/liquid-glass/speedtest.png
+    icon: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/icons/liquid-glass/speedtest.png
 - select:
     name: Netflix
     policies:
@@ -525,7 +525,7 @@ policy_groups:
     - 韩国手动场景
     - 美国手动场景
     - 全球手动场景
-    icon: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/icons/liquid-glass/netflix.png
+    icon: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/icons/liquid-glass/netflix.png
 - select:
     name: Apple TV
     policies:
@@ -537,7 +537,7 @@ policy_groups:
     - 新国手动场景
     - 美国手动场景
     - 全球手动场景
-    icon: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/icons/liquid-glass/apple-tv.png
+    icon: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/icons/liquid-glass/apple-tv.png
 - select:
     name: Apple服务
     policies:
@@ -550,7 +550,7 @@ policy_groups:
     - 新国手动场景
     - 美国手动场景
     - 全球手动场景
-    icon: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/icons/liquid-glass/apple-services.png
+    icon: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/icons/liquid-glass/apple-services.png
 - select:
     name: Spotify
     policies:
@@ -562,7 +562,7 @@ policy_groups:
     - 新国手动场景
     - 美国手动场景
     - 全球手动场景
-    icon: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/icons/liquid-glass/spotify.png
+    icon: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/icons/liquid-glass/spotify.png
 - select:
     name: 社交媒体
     policies:
@@ -574,7 +574,7 @@ policy_groups:
     - 新国手动场景
     - 美国手动场景
     - 全球手动场景
-    icon: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/icons/liquid-glass/social-media.png
+    icon: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/icons/liquid-glass/social-media.png
 - select:
     name: 国际媒体
     policies:
@@ -586,7 +586,7 @@ policy_groups:
     - 新国手动场景
     - 美国手动场景
     - 全球手动场景
-    icon: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/icons/liquid-glass/international-media.png
+    icon: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/icons/liquid-glass/international-media.png
 - select:
     name: 加密货币
     policies:
@@ -598,7 +598,7 @@ policy_groups:
     - 新国手动场景
     - 美国手动场景
     - 全球手动场景
-    icon: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/icons/liquid-glass/cryptocurrency.png
+    icon: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/icons/liquid-glass/cryptocurrency.png
 - select:
     name: 开发者服务
     policies:
@@ -610,7 +610,7 @@ policy_groups:
     - 新国手动场景
     - 美国手动场景
     - 全球手动场景
-    icon: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/icons/liquid-glass/developer.png
+    icon: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/icons/liquid-glass/developer.png
 - select:
     name: 漏网之鱼
     policies:
@@ -622,7 +622,7 @@ policy_groups:
     - 韩国手动场景
     - 新国手动场景
     - 美国手动场景
-    icon: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/icons/liquid-glass/final.png
+    icon: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/icons/liquid-glass/final.png
 - select:
     name: 香港手动策略
     policies:
@@ -795,32 +795,32 @@ rules:
     match: gamer.com.tw
     policy: 社交媒体
 - rule_set:
-    match: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Custom_US_Proxy.list
+    match: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Custom_US_Proxy.list
     policy: 美国手动场景
     name: Custom US Proxy
     update_interval: 28800
 - rule_set:
-    match: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/TikTok.yaml
+    match: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/TikTok.yaml
     policy: TikTok
     name: TikTok
     update_interval: 86400
 - rule_set:
-    match: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/Anthropic.yaml
+    match: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/Anthropic.yaml
     policy: AI
     name: Anthropic
     update_interval: 86400
 - rule_set:
-    match: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/category-ai-!cn.list
+    match: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/category-ai-!cn.list
     policy: AI
     name: AI
     update_interval: 28800
 - rule_set:
-    match: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/Speedtest.yaml
+    match: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/Speedtest.yaml
     policy: Speedtest Intl
     name: Speedtest Intl
     update_interval: 86400
 - rule_set:
-    match: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/Netflix.yaml
+    match: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/Netflix.yaml
     policy: Netflix
     name: Netflix
     update_interval: 86400
@@ -830,7 +830,7 @@ rules:
     name: Apple TV
     update_interval: 28800
 - rule_set:
-    match: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/Spotify.yaml
+    match: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/Spotify.yaml
     policy: Spotify
     name: Spotify
     update_interval: 86400
@@ -1000,7 +1000,7 @@ rules:
     name: 社交媒体 - Patreon
     update_interval: 28800
 - rule_set:
-    match: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/Category-Dev.yaml
+    match: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/Category-Dev.yaml
     policy: 开发者服务
     name: 开发者服务
     update_interval: 86400
@@ -1015,27 +1015,27 @@ rules:
     name: Apple服务 - Domain
     update_interval: 28800
 - rule_set:
-    match: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/LAN.yaml
+    match: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/LAN.yaml
     policy: DIRECT
     name: LAN
     update_interval: 86400
 - rule_set:
-    match: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/China.yaml
+    match: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/China.yaml
     policy: DIRECT
     name: CN REGION
     update_interval: 86400
 - rule_set:
-    match: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/category-cryptocurrency.list
+    match: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/category-cryptocurrency.list
     policy: 加密货币
     name: 加密货币
     update_interval: 28800
 - rule_set:
-    match: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/category-media.list
+    match: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/category-media.list
     policy: 国际媒体
     name: 国际媒体 - category-media
     update_interval: 28800
 - rule_set:
-    match: https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/category-entertainment.list
+    match: https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/category-entertainment.list
     policy: 国际媒体
     name: 国际媒体 - category-entertainment
     update_interval: 28800

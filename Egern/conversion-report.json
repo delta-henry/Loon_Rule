@@ -1,9 +1,9 @@
 {
   "date": "2026-11-16",
   "timezone": "Asia/Taipei",
-  "source_url": "https://github.com/hengruili2000/Loon_Rule/blob/main/Loon_custom.lcf",
-  "source_blob_sha": "a1a224ed582cb5b94ece3a420440f6ef8f533d2f",
-  "source_sha256": "50ffcf59a6c4f77e160a1b382c01c4418934789719d363a4d4392fc185403a92",
+  "source_url": "https://github.com/delta-henry/Loon_Rule/blob/main/Loon_custom.lcf",
+  "source_blob_sha": "1c1588533e0c18937530e03e6a62a6d2e4d3aafb",
+  "source_sha256": "29921f2c5349c0b394b2e348d493181dca7f9b02eabaffbf9bb3f2ddb19d2293",
   "policy_groups": 28,
   "scene_ssid": "ASUS_C8_5G",
   "rules": 65,
@@ -11,15 +11,15 @@
     {
       "tag": "Custom US Proxy",
       "policy": "美国手动场景",
-      "original_url": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Custom_US_Proxy.list",
-      "converted_source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Custom_US_Proxy.list",
+      "original_url": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Custom_US_Proxy.list",
+      "converted_source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Custom_US_Proxy.list",
       "mode": "live-original"
     },
     {
       "tag": "TikTok",
       "policy": "TikTok",
       "original_url": "https://kelee.one/Tool/Loon/Lsr/TikTok.lsr",
-      "converted_source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/TikTok.yaml",
+      "converted_source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/TikTok.yaml",
       "mode": "converted-remote",
       "conversion_upstream": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/TikTok/TikTok.list",
       "sync_interval_seconds": 86400
@@ -27,24 +27,24 @@
     {
       "tag": "Anthropic",
       "policy": "AI",
-      "original_url": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Anthropic.list",
-      "converted_source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/Anthropic.yaml",
+      "original_url": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Anthropic.list",
+      "converted_source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/Anthropic.yaml",
       "mode": "converted-remote",
-      "conversion_upstream": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Anthropic.list",
+      "conversion_upstream": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Anthropic.list",
       "sync_interval_seconds": 86400
     },
     {
       "tag": "AI",
       "policy": "AI",
-      "original_url": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/category-ai-!cn.list",
-      "converted_source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/category-ai-!cn.list",
+      "original_url": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/category-ai-!cn.list",
+      "converted_source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/category-ai-!cn.list",
       "mode": "live-original"
     },
     {
       "tag": "Speedtest Intl",
       "policy": "Speedtest Intl",
       "original_url": "https://kelee.one/Tool/Loon/Lsr/SpeedtestInternational.lsr",
-      "converted_source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/Speedtest.yaml",
+      "converted_source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/Speedtest.yaml",
       "mode": "converted-remote",
       "conversion_upstream": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Speedtest/Speedtest.list",
       "sync_interval_seconds": 86400
@@ -53,7 +53,7 @@
       "tag": "Netflix",
       "policy": "Netflix",
       "original_url": "https://rule.kelee.one/Loon/Netflix.lsr",
-      "converted_source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/Netflix.yaml",
+      "converted_source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/Netflix.yaml",
       "mode": "converted-remote",
       "conversion_upstream": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Netflix/Netflix.list",
       "sync_interval_seconds": 86400
@@ -69,7 +69,7 @@
       "tag": "Spotify",
       "policy": "Spotify",
       "original_url": "https://rule.kelee.one/Loon/Spotify.lsr",
-      "converted_source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/Spotify.yaml",
+      "converted_source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/Spotify.yaml",
       "mode": "converted-remote",
       "conversion_upstream": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Spotify/Spotify.list",
       "sync_interval_seconds": 86400
@@ -308,10 +308,10 @@
     {
       "tag": "开发者服务",
       "policy": "开发者服务",
-      "original_url": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Category-Dev.list",
-      "converted_source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/Category-Dev.yaml",
+      "original_url": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Category-Dev.list",
+      "converted_source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/Category-Dev.yaml",
       "mode": "converted-remote",
-      "conversion_upstream": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Category-Dev.list",
+      "conversion_upstream": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Category-Dev.list",
       "sync_interval_seconds": 86400
     },
     {
@@ -332,7 +332,7 @@
       "tag": "LAN",
       "policy": "DIRECT",
       "original_url": "https://kelee.one/Tool/Loon/Lsr/LAN_SPLITTER.lsr",
-      "converted_source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/LAN.yaml",
+      "converted_source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/LAN.yaml",
       "mode": "converted-remote",
       "conversion_upstream": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Lan/Lan.list",
       "sync_interval_seconds": 86400
@@ -341,7 +341,7 @@
       "tag": "CN REGION",
       "policy": "DIRECT",
       "original_url": "https://kelee.one/Tool/Loon/Lsr/REGION_SPLITTER.lsr",
-      "converted_source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/China.yaml",
+      "converted_source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/China.yaml",
       "mode": "converted-remote",
       "conversion_upstream": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/China/China.list",
       "sync_interval_seconds": 86400
@@ -349,22 +349,22 @@
     {
       "tag": "加密货币",
       "policy": "加密货币",
-      "original_url": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/category-cryptocurrency.list",
-      "converted_source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/category-cryptocurrency.list",
+      "original_url": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/category-cryptocurrency.list",
+      "converted_source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/category-cryptocurrency.list",
       "mode": "live-original"
     },
     {
       "tag": "国际媒体 - category-media",
       "policy": "国际媒体",
-      "original_url": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/category-media.list",
-      "converted_source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/category-media.list",
+      "original_url": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/category-media.list",
+      "converted_source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/category-media.list",
       "mode": "live-original"
     },
     {
       "tag": "国际媒体 - category-entertainment",
       "policy": "国际媒体",
-      "original_url": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/category-entertainment.list",
-      "converted_source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/category-entertainment.list",
+      "original_url": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/category-entertainment.list",
+      "converted_source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/category-entertainment.list",
       "mode": "live-original"
     },
     {
@@ -403,27 +403,27 @@
       "reason": "Egern has no documented process-name matcher"
     },
     {
-      "source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Anthropic.list",
+      "source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Anthropic.list",
       "rule": "PROCESS-NAME,Claude",
       "reason": "Egern has no documented process-name matcher"
     },
     {
-      "source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Anthropic.list",
+      "source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Anthropic.list",
       "rule": "PROCESS-NAME,Claude.exe",
       "reason": "Egern has no documented process-name matcher"
     },
     {
-      "source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Anthropic.list",
+      "source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Anthropic.list",
       "rule": "PROCESS-NAME,claude",
       "reason": "Egern has no documented process-name matcher"
     },
     {
-      "source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Anthropic.list",
+      "source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Anthropic.list",
       "rule": "PROCESS-NAME,claude.exe",
       "reason": "Egern has no documented process-name matcher"
     },
     {
-      "source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Anthropic.list",
+      "source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Anthropic.list",
       "rule": "PROCESS-NAME,cowork-svc.exe",
       "reason": "Egern has no documented process-name matcher"
     },
@@ -436,6 +436,41 @@
       "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Spotify/Spotify.list",
       "rule": "PROCESS-NAME,com.spotify.music",
       "reason": "Egern has no documented process-name matcher"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Instagram/Instagram.list",
+      "rule": "domain_suffix_set:cdninstagram.com",
+      "reason": "Duplicate rule across merged sources"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Instagram/Instagram.list",
+      "rule": "domain_suffix_set:instagr.am",
+      "reason": "Duplicate rule across merged sources"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Instagram/Instagram.list",
+      "rule": "domain_suffix_set:instagram.com",
+      "reason": "Duplicate rule across merged sources"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Line/Line.list",
+      "rule": "ip_cidr_set:119.235.236.0/23",
+      "reason": "Duplicate rule across merged sources"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Whatsapp/Whatsapp.list",
+      "rule": "domain_suffix_set:whatsapp.biz",
+      "reason": "Duplicate rule across merged sources"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Whatsapp/Whatsapp.list",
+      "rule": "domain_suffix_set:whatsapp.com",
+      "reason": "Duplicate rule across merged sources"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Whatsapp/Whatsapp.list",
+      "rule": "domain_suffix_set:whatsapp.net",
+      "reason": "Duplicate rule across merged sources"
     }
   ],
   "normalized_cidrs": [
@@ -448,6 +483,151 @@
       "source": "Loon local rules",
       "from": "198.18.0.1/16",
       "to": "198.18.0.0/16"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:113.248.172.245/128",
+      "to": "::ffff:71f8:acf5/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:114.235.96.186/128",
+      "to": "::ffff:72eb:60ba/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:115.236.128.112/128",
+      "to": "::ffff:73ec:8070/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:115.236.128.120/128",
+      "to": "::ffff:73ec:8078/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:115.236.128.24/128",
+      "to": "::ffff:73ec:8018/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:115.236.128.80/128",
+      "to": "::ffff:73ec:8050/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:117.64.75.196/128",
+      "to": "::ffff:7540:4bc4/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:117.68.200.210/128",
+      "to": "::ffff:7544:c8d2/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:117.87.144.24/128",
+      "to": "::ffff:7557:9018/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:121.56.126.255/128",
+      "to": "::ffff:7938:7eff/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:124.73.198.81/128",
+      "to": "::ffff:7c49:c651/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:124.73.200.142/128",
+      "to": "::ffff:7c49:c88e/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:175.6.84.30/128",
+      "to": "::ffff:af06:541e/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:175.6.84.96/128",
+      "to": "::ffff:af06:5460/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:183.161.144.133/128",
+      "to": "::ffff:b7a1:9085/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:183.161.144.230/128",
+      "to": "::ffff:b7a1:90e6/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:183.161.149.105/128",
+      "to": "::ffff:b7a1:9569/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:198.18.5.138/128",
+      "to": "::ffff:c612:58a/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:198.18.6.81/128",
+      "to": "::ffff:c612:651/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:198.18.6.83/128",
+      "to": "::ffff:c612:653/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:223.240.191.238/128",
+      "to": "::ffff:dff0:bfee/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:27.157.209.46/128",
+      "to": "::ffff:1b9d:d12e/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:58.217.232.117/128",
+      "to": "::ffff:3ad9:e875/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:58.217.232.68/128",
+      "to": "::ffff:3ad9:e844/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:58.217.232.79/128",
+      "to": "::ffff:3ad9:e84f/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:58.58.0.90/128",
+      "to": "::ffff:3a3a:5a/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:60.171.183.161/128",
+      "to": "::ffff:3cab:b7a1/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:60.171.183.186/128",
+      "to": "::ffff:3cab:b7ba/128"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Loon/ChinaMax/ChinaMax.list",
+      "from": "::ffff:60.171.183.98/128",
+      "to": "::ffff:3cab:b762/128"
     }
   ],
   "plugins": [

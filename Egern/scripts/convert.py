@@ -31,7 +31,7 @@ by_url = {x['url']: x for x in resources}
 by_role = {x['role']: x for x in resources if x['role'] != 'original'}
 sync_report = json.loads((ROOT / 'rules/sync-report.json').read_text())
 remote_specs = {x['tag']: x for x in sync_report['sources']}
-REMOTE_BASE = 'https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/Egern/rules/'
+REMOTE_BASE = 'https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/Egern/rules/'
 skipped = [r for spec in remote_specs.values() for r in spec['omitted_rules']]
 normalized = [r for spec in remote_specs.values() for r in spec['normalized_cidrs']]
 remote_report = []
@@ -199,8 +199,8 @@ for line in sections['Plugin']:
     fields = split_csv(line); opt = dict(x.split('=', 1) for x in fields[1:])
     plugins.append({'name': fields[0].split('/')[-1], 'url': fields[0], 'original_enabled': opt.get('enabled', 'true') == 'true', 'original_policy': opt.get('policy'), 'status': 'not-migrated', 'reason': 'Original Kelee endpoints returned HTTP 403; source content and Egern script compatibility could not be verified'})
 report = {'date': '2026-11-16', 'timezone': 'Asia/Taipei',
-          'source_url': 'https://github.com/hengruili2000/Loon_Rule/blob/main/Loon_custom.lcf',
-          'source_blob_sha': 'a1a224ed582cb5b94ece3a420440f6ef8f533d2f',
+          'source_url': 'https://github.com/delta-henry/Loon_Rule/blob/main/Loon_custom.lcf',
+          'source_blob_sha': '1c1588533e0c18937530e03e6a62a6d2e4d3aafb',
           'source_sha256': hashlib.sha256(SOURCE.read_bytes()).hexdigest(),
           'policy_groups': len(groups), 'scene_ssid': SCENE_SSID, 'rules': len(profile['rules']), 'remote_rules': remote_report,
           'omitted_rules': skipped, 'normalized_cidrs': normalized, 'plugins': plugins,

@@ -24,35 +24,35 @@
     {
       "id": "Anthropic",
       "tag": "Anthropic",
-      "source_url": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Anthropic.list",
+      "source_url": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Anthropic.list",
       "output": "rules/Anthropic.yaml",
       "source_sha256": "3908ec440074d7a311633e92c130bc7e481697a3e80abe7ac205800cd98df653",
-      "output_sha256": "af945cecacd66aca6ad5aeca9d597a74d59953c1a736df96f4cedaee054666b4",
+      "output_sha256": "6d4fddc7647342fb25f22e9bd6488621b88a7f1abbfc599bda5d11eba8f38893",
       "input_rules": 44,
       "converted_rules": 39,
       "omitted_rules": [
         {
-          "source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Anthropic.list",
+          "source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Anthropic.list",
           "rule": "PROCESS-NAME,Claude",
           "reason": "Egern has no documented process-name matcher"
         },
         {
-          "source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Anthropic.list",
+          "source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Anthropic.list",
           "rule": "PROCESS-NAME,Claude.exe",
           "reason": "Egern has no documented process-name matcher"
         },
         {
-          "source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Anthropic.list",
+          "source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Anthropic.list",
           "rule": "PROCESS-NAME,claude",
           "reason": "Egern has no documented process-name matcher"
         },
         {
-          "source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Anthropic.list",
+          "source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Anthropic.list",
           "rule": "PROCESS-NAME,claude.exe",
           "reason": "Egern has no documented process-name matcher"
         },
         {
-          "source": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Anthropic.list",
+          "source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Anthropic.list",
           "rule": "PROCESS-NAME,cowork-svc.exe",
           "reason": "Egern has no documented process-name matcher"
         }
@@ -114,10 +114,10 @@
     {
       "id": "Category-Dev",
       "tag": "开发者服务",
-      "source_url": "https://raw.githubusercontent.com/hengruili2000/Loon_Rule/main/rule/Category-Dev.list",
+      "source_url": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Category-Dev.list",
       "output": "rules/Category-Dev.yaml",
       "source_sha256": "aae61bd729f35c20f89b56bd078244d19e93674dff493f4b483886b3d2934ecf",
-      "output_sha256": "e8490d159471df2f9b14943b5a8580ccdd1e4a1de240859e5be4d5ab85b3d422",
+      "output_sha256": "20cc704d14a243569bed9b4a3dded99b31cf741f1b1a25faae8b1066b0a89f58",
       "input_rules": 709,
       "converted_rules": 709,
       "omitted_rules": [],
