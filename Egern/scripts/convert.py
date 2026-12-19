@@ -183,7 +183,7 @@ profile['modules'] = user_modules
 remainder = {k: v for k, v in profile.items() if k not in user_settings and k != 'modules'}
 json_text = json.dumps(remainder, ensure_ascii=False)
 yaml = subprocess.run(['ruby', '-rjson', '-ryaml', '-e', 'STDOUT.write(YAML.dump(JSON.parse(STDIN.read)))'], input=json_text, text=True, capture_output=True, check=True).stdout
-header = '''# Loon_custom.lcf → Egern；转换日期 2026-11-16（Asia/Taipei）。
+header = '''# 初始 Loon 输入快照（sources/Loon_custom.lcf）→ Egern；转换日期 2026-11-16（Asia/Taipei）。
 # 导入后先向「节点订阅」添加订阅并选择地区节点；原文件不含任何订阅。
 # DNS 分流从流量域名规则派生，代理域名使用 RemoteDNS，直连域名使用 DNSPod。
 # 启用指定的 14 个模块。DNS 适用范围与例外见 README.md。
@@ -199,7 +199,7 @@ for line in sections['Plugin']:
     fields = split_csv(line); opt = dict(x.split('=', 1) for x in fields[1:])
     plugins.append({'name': fields[0].split('/')[-1], 'url': fields[0], 'original_enabled': opt.get('enabled', 'true') == 'true', 'original_policy': opt.get('policy'), 'status': 'not-migrated', 'reason': 'Original Kelee endpoints returned HTTP 403; source content and Egern script compatibility could not be verified'})
 report = {'date': '2026-11-16', 'timezone': 'Asia/Taipei',
-          'source_url': 'https://github.com/delta-henry/Loon_Rule/blob/main/Loon_custom.lcf',
+          'source_url': 'https://github.com/delta-henry/Loon_Rule/blob/main/Egern/sources/Loon_custom.lcf',
           'source_blob_sha': '1c1588533e0c18937530e03e6a62a6d2e4d3aafb',
           'source_sha256': hashlib.sha256(SOURCE.read_bytes()).hexdigest(),
           'policy_groups': len(groups), 'scene_ssid': SCENE_SSID, 'rules': len(profile['rules']), 'remote_rules': remote_report,

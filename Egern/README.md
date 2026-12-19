@@ -1,6 +1,6 @@
 # Egern 配置迁移
 
-本目录将仓库根目录的 `Loon_custom.lcf` 转为 Egern YAML。转换日期：2026-11-16（Asia/Taipei）。使用用户指定的通用设置和真实 IP 域名，启用 14 个模块，并从流量规则派生 DNS 分流。不兼容的远程规则由 GitHub Actions 每 24 小时转换成独立远程产物，主配置不再内嵌这些上游规则。原 Loon 插件的逐项等价迁移状态仍记录在 `plugin-status.md`。
+本目录将初始 Loon 输入快照 `sources/Loon_custom.lcf` 转为 Egern YAML。转换日期：2026-11-16（Asia/Taipei）。使用用户指定的通用设置和真实 IP 域名，启用 14 个模块，并从流量规则派生 DNS 分流。不兼容的远程规则由 GitHub Actions 每 24 小时转换成独立远程产物，主配置不再内嵌这些上游规则。原 Loon 插件的逐项迁移状态仍记录在 `conversion-report.json` 的 `plugins` 字段。
 
 ## 导入
 
@@ -98,7 +98,7 @@ Speedtest Intl 在原有位置引用测速规则集，包括测速域名、关�
 
 - Category-Dev 的 AWS ECR `AND/NOT/DOMAIN-WILDCARD` 条件由每日转换器转为等价域名正则，保存在独立远程产物中。
 - 生成主配置时有 8 条 PROCESS-NAME 规则未迁移，Anthropic 中有 5 条，替代的 TikTok、Netflix、Spotify 中各有 1 条。Egern 当前文档的规则类型不包含进程匹配，相应服务的域名和 IP 规则仍保留。最新条目见 `rules/sync-report.json`。
-- 初始 28 个可莉 Loon 插件没有根据其原文自动转换：原资源在初次迁移环境返回 403。后续用户指定的 14 个模块已单独启用，其中部分功能与原插件重叠，但未证明逐项等价。历史清单、原启用状态及绑定策略见 `plugin-status.md` 和报告。
+- 初始 28 个可莉 Loon 插件没有根据其原文自动转换：原资源在初次迁移环境返回 403。后续用户指定的 14 个模块已单独启用，其中部分功能与原插件重叠，但未证明逐项等价。历史清单、原启用状态及绑定策略见 `conversion-report.json` 的 `plugins` 字段。
 - 原可莉 GeoIP/ASN 下载返回 403；现按用户指定覆盖为 Loyalsoldier GeoIP，ASN 未设置自定义下载地址。数据库内容可能与原 Loon 版本不同。
 - `sni-sniffing`、`dns-reject-mode`、`domain-reject-mode`、`udp-fallback-mode`、`interface-mode`、全局 `test-timeout` 和 `resource-parser` 未找到直接对应的已文档化配置项，因此未伪造等价字段。STUN 拒绝规则也不能代替 Loon 对所有 UDP 失败连接的 REJECT 回退语义。
 - 本地 CIDR 中带主机位的地址已规范化，例如 `28.0.0.1/8` → `28.0.0.0/8`，实际网络范围不变。
@@ -126,6 +126,6 @@ python3 Egern/scripts/validate.py
 
 ## 来源与署名
 
-- [原 Loon 配置](https://github.com/delta-henry/Loon_Rule/blob/main/Loon_custom.lcf)，保留原文件中的 iKeLee 署名。
+- [初始 Loon 输入快照](sources/Loon_custom.lcf)，保留原文件中的 iKeLee 署名。
 - [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)，替代规则来源；完整来源 URL 记录在报告和资源清单。
 - [Egern 配置示例](https://egernapp.com/docs/configuration/example/)、[策略组](https://egernapp.com/docs/configuration/policy_groups/)、[规则](https://egernapp.com/docs/configuration/rules/)、[DNS](https://egernapp.com/docs/configuration/dns/)、[模块兼容说明](https://egernapp.com/docs/faq/)、[官方格式转换器](https://gen.egernapp.com/)。

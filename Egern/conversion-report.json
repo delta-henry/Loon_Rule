@@ -1,7 +1,7 @@
 {
   "date": "2026-11-16",
   "timezone": "Asia/Taipei",
-  "source_url": "https://github.com/delta-henry/Loon_Rule/blob/main/Loon_custom.lcf",
+  "source_url": "https://github.com/delta-henry/Loon_Rule/blob/main/Egern/sources/Loon_custom.lcf",
   "source_blob_sha": "1c1588533e0c18937530e03e6a62a6d2e4d3aafb",
   "source_sha256": "29921f2c5349c0b394b2e348d493181dca7f9b02eabaffbf9bb3f2ddb19d2293",
   "policy_groups": 28,

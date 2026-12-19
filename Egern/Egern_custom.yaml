@@ -1,4 +1,4 @@
-# Loon_custom.lcf → Egern；转换日期 2026-11-16（Asia/Taipei）。
+# 初始 Loon 输入快照（sources/Loon_custom.lcf）→ Egern；转换日期 2026-11-16（Asia/Taipei）。
 # 导入后先向「节点订阅」添加订阅并选择地区节点；原文件不含任何订阅。
 # DNS 分流从流量域名规则派生，代理域名使用 RemoteDNS，直连域名使用 DNSPod。
 # 启用指定的 14 个模块。DNS 适用范围与例外见 README.md。
