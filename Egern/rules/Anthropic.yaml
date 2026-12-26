@@ -28,7 +28,6 @@ domain_suffix_set:
   - "modelcontextprotocol.io"
   - "modelcontextprotocol.net"
   - "modelcontextprotocol.org"
-  - "sentry.io"
   - "statsigapi.net"
   - "intercom.io"
   - "intercomcdn.com"
@@ -38,7 +37,6 @@ domain_set:
   - "anthropic.auth0.com"
   - "anthropic-com.ghost.io"
   - "cdn.growthbook.io"
-  - "browser-intake-us5-datadoghq.com"
   - "cdn.usefathom.com"
 domain_keyword_set:
   - "datadog"
