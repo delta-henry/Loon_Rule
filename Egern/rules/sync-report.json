@@ -26,10 +26,10 @@
       "tag": "Anthropic",
       "source_url": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Anthropic.list",
       "output": "rules/Anthropic.yaml",
-      "source_sha256": "54d77d7aa9abbf81d2db179c48b5131e3da27517cef4f15153d478afa656e4b6",
-      "output_sha256": "7191562f6eef3c36681374a75f6b97bdc25901757c6febfab3fe6e838ba6b9b0",
-      "input_rules": 42,
-      "converted_rules": 37,
+      "source_sha256": "92829852f2662d3ffd6605d0990d2a9cb96d2a4863ffcb9ede615a7ece46f9d5",
+      "output_sha256": "14873604867479b0c9245e62436c004e694b8b673a0c9e7b03e24073e775cebd",
+      "input_rules": 40,
+      "converted_rules": 35,
       "omitted_rules": [
         {
           "source": "https://raw.githubusercontent.com/delta-henry/Loon_Rule/main/rule/Anthropic.list",

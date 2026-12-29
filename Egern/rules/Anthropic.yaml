@@ -29,8 +29,6 @@ domain_suffix_set:
   - "modelcontextprotocol.net"
   - "modelcontextprotocol.org"
   - "statsigapi.net"
-  - "intercom.io"
-  - "intercomcdn.com"
 domain_set:
   - "servd-anthropic-website.b-cdn.net"
   - "anthropic.com.cdn.cloudflare.net"
